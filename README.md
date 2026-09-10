@@ -42,6 +42,7 @@ We collect information to provide AI-driven health insights, evaluate body metri
 We do **not** sell, rent, or trade your personal health data. We share data only with trusted infrastructure partners to enable core application features:
 * **Google Firebase:** For secure data hosting and authentication.
 * **Google Gemini API:** To process food photos, health summaries, and physique analysis images. Your data is not used to train public LLM models.
+* RevenueCat: To manage and verify subscription purchases, track entitlement status, and process renewal/cancellation events for Beift Pro.
 * **Open-Meteo:** For localized weather data.
 * **Trainers/Dieticians:** Only when you explicitly choose to connect with them.
 
